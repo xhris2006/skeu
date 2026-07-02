@@ -19,12 +19,12 @@ interface Product {
   rating?: number
 }
 
-const CATEGORIES = ['Tous', 'Visage', 'Corps', 'Cheveux', 'Levres', 'Yeux', 'Parfums', 'Solaire', 'Bio']
+const CATEGORIES = ['Tous', 'Visage', 'Corps', 'Cheveux', 'Lèvres', 'Yeux', 'Parfums', 'Solaire', 'Bio']
 const SORT_OPTIONS = [
-  { label: 'Popularite', value: 'popular' },
+  { label: 'Popularité', value: 'popular' },
   { label: 'Prix croissant', value: 'price_asc' },
-  { label: 'Prix decroissant', value: 'price_desc' },
-  { label: 'Nouveautes', value: 'newest' },
+  { label: 'Prix décroissant', value: 'price_desc' },
+  { label: 'Nouveautés', value: 'newest' },
 ]
 
 function ProductsContent() {
@@ -123,8 +123,8 @@ function ProductsContent() {
           </div>
         ) : products.length === 0 ? (
           <div className="text-center py-20 text-gray-400">
-            <p className="font-medium">Aucun produit trouve</p>
-            <p className="text-sm mt-1">Essayez une autre categorie ou une autre recherche</p>
+            <p className="font-medium">Aucun produit trouvé</p>
+            <p className="text-sm mt-1">Essayez une autre catégorie ou une autre recherche</p>
           </div>
         ) : (
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">

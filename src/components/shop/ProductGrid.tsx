@@ -21,7 +21,9 @@ export default function ProductGrid({ title, subtitle, query = '', viewAllHref, 
   const [loading,  setLoading]  = useState(true)
 
   useEffect(() => {
-    fetch(`/api/products${query}&limit=${maxItems}`)
+    const params = new URLSearchParams(query)
+    params.set('limit', String(maxItems))
+    fetch(`/api/products?${params.toString()}`)
       .then(r => r.json())
       .then(d => { setProducts(d.products || []); setLoading(false) })
       .catch(() => setLoading(false))

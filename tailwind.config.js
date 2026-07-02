@@ -36,6 +36,7 @@ module.exports = {
         'fade-up':     'fadeUp 0.6s ease forwards',
         'fade-in':     'fadeIn 0.4s ease forwards',
         'slide-left':  'slideLeft 0.5s ease forwards',
+        'slide-right': 'slideRight 0.3s ease forwards',
         'pulse-soft':  'pulseSoft 2s ease-in-out infinite',
         'float':       'float 3s ease-in-out infinite',
       },
@@ -50,6 +51,10 @@ module.exports = {
         },
         slideLeft: {
           '0%':   { opacity: '0', transform: 'translateX(20px)' },
+          '100%': { opacity: '1', transform: 'translateX(0)' },
+        },
+        slideRight: {
+          '0%':   { opacity: '0', transform: 'translateX(-24px)' },
           '100%': { opacity: '1', transform: 'translateX(0)' },
         },
         pulseSoft: {

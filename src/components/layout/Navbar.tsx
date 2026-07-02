@@ -18,7 +18,7 @@ import { useCartStore } from '@/store/cartStore'
 
 const navLinks = [
   { label: 'Boutique', href: '/products' },
-  { label: 'Nouveautes', href: '/products?badge=New' },
+  { label: 'Nouveautés', href: '/products?badge=New' },
   { label: 'Promotions', href: '/products?badge=50%25+OFF' },
   { label: 'Best Sellers', href: '/products?badge=Best+Seller' },
   { label: 'Compte', href: '/account' },
@@ -27,7 +27,7 @@ const navLinks = [
 const topHighlights = [
   { icon: Leaf, label: 'Vegan' },
   { icon: ShieldCheck, label: 'Cruelty-Free' },
-  { icon: BadgeCheck, label: 'Dermatologiquement teste' },
+  { icon: BadgeCheck, label: 'Dermatologiquement testé' },
   { icon: Truck, label: 'Livraison rapide au Cameroun' },
 ]
 

@@ -13,7 +13,7 @@ export default function Footer() {
             <h2 className="font-display text-3xl font-semibold">skeu</h2>
           </div>
           <p className="text-violet-300 text-sm leading-relaxed">
-            Cosmetiques premium formules pour sublimer chaque peau. Vegan, cruelty-free et dermatologiquement testes.
+            Cosmétiques premium formulés pour sublimer chaque peau. Vegan, cruelty-free et dermatologiquement testés.
           </p>
           <div className="flex gap-4 mt-6">
             {[Instagram, Twitter, Facebook, Linkedin].map((Icon, i) => (
@@ -27,7 +27,7 @@ export default function Footer() {
         <div>
           <h3 className="font-semibold text-sm tracking-widest uppercase text-violet-400 mb-4">Boutique</h3>
           <ul className="space-y-3 text-sm text-violet-200">
-            {['Tous les produits', 'Best Sellers', 'Nouveautes', 'Promotions', 'Soins visage', 'Corps et bien-etre'].map((label) => (
+            {['Tous les produits', 'Best Sellers', 'Nouveautés', 'Promotions', 'Soins visage', 'Corps et bien-être'].map((label) => (
               <li key={label}>
                 <Link href="/products" className="hover:text-white transition-colors">
                   {label}
@@ -40,7 +40,7 @@ export default function Footer() {
         <div>
           <h3 className="font-semibold text-sm tracking-widest uppercase text-violet-400 mb-4">Aide</h3>
           <ul className="space-y-3 text-sm text-violet-200">
-            {['FAQ', 'Livraison', 'Retours', 'Contact', 'A propos'].map((label) => (
+            {['FAQ', 'Livraison', 'Retours', 'Contact', 'À propos'].map((label) => (
               <li key={label}>
                 <a href="#" className="hover:text-white transition-colors">
                   {label}
@@ -71,11 +71,11 @@ export default function Footer() {
 
       <div className="border-t border-violet-900 text-center text-violet-400 text-xs py-6">
         <span className="inline-flex items-center gap-2">
-          <span>© {new Date().getFullYear()} skeu. Tous droits reserves.</span>
+          <span>© {new Date().getFullYear()} skeu. Tous droits réservés.</span>
           <span>·</span>
           <span className="inline-flex items-center gap-1">
             <CreditCard size={12} />
-            Paiement securise via Fapshi
+            Paiement sécurisé via Fapshi
           </span>
         </span>
       </div>

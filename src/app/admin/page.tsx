@@ -68,7 +68,7 @@ export default function AdminDashboard() {
     setSaving(true)
     try {
       if (!form.name.trim() || !form.description.trim() || !form.category.trim()) {
-        throw new Error('Nom, description et categorie sont requis')
+        throw new Error('Nom, description et catégorie sont requis')
       }
 
       const payload = {
@@ -431,13 +431,13 @@ export default function AdminDashboard() {
                 </div>
               ))}
               <div>
-                <label className="block text-xs font-medium text-gray-600 mb-1">Categorie *</label>
+                <label className="block text-xs font-medium text-gray-600 mb-1">Catégorie *</label>
                 <select
                   value={form.category}
                   onChange={(e) => setForm((p) => ({ ...p, category: e.target.value }))}
                   className="w-full px-3 py-2 rounded-xl border border-gray-200 bg-gray-50 text-sm focus:outline-none focus:border-violet-400"
                 >
-                  <option value="">Selectionner une categorie</option>
+                  <option value="">Sélectionner une catégorie</option>
                   {categoryOptions.map((category) => (
                     <option key={category} value={category}>
                       {category}

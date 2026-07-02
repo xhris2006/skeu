@@ -36,7 +36,7 @@ export default function CartSidebar() {
             <div className="text-center py-16 text-gray-400">
               <ShoppingBag size={48} className="mx-auto mb-3 text-gray-200" />
               <p className="font-medium">Votre panier est vide</p>
-              <p className="text-sm mt-1">Decouvrez nos produits</p>
+              <p className="text-sm mt-1">Découvrez nos produits</p>
             </div>
           ) : (
             items.map((item) => (

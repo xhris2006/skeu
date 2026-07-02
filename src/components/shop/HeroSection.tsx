@@ -1,11 +1,12 @@
 'use client'
+import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight, BadgeCheck, Beaker, Leaf, Rabbit, Sparkles, Star, Truck } from 'lucide-react'
 
 const trustBadges = [
   { icon: Leaf, label: '100% Naturel' },
   { icon: Rabbit, label: 'Cruelty-Free' },
-  { icon: Beaker, label: 'Derma Teste' },
+  { icon: Beaker, label: 'Dermatologiquement testé' },
   { icon: Truck, label: 'Livraison rapide' },
 ]
 
@@ -35,17 +36,17 @@ export default function HeroSection() {
             className="text-gray-500 text-lg leading-relaxed max-w-lg mx-auto lg:mx-0 mb-8 animate-fade-up"
             style={{ animationDelay: '0.2s' }}
           >
-            Des cosmetiques formules avec soin pour sublimer chaque peau. Naturels, ethiques et efficaces, penses pour vous.
+            Des cosmétiques formulés avec soin pour sublimer chaque peau. Naturels, éthiques et efficaces, pensés pour vous.
           </p>
 
           <div
             className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-up"
             style={{ animationDelay: '0.3s' }}
           >
-            <Link href="/products" className="btn-primary inline-flex items-center gap-2 text-sm">
+            <Link href="/products" className="btn-primary inline-flex items-center justify-center gap-2 text-sm">
               Explorer la boutique <ArrowRight size={16} />
             </Link>
-            <Link href="/products?badge=Best+Seller" className="btn-outline inline-flex items-center gap-2 text-sm">
+            <Link href="/products?badge=Best+Seller" className="btn-outline inline-flex items-center justify-center gap-2 text-sm">
               <Sparkles size={16} />
               Best Sellers
             </Link>
@@ -65,37 +66,42 @@ export default function HeroSection() {
         </div>
 
         <div className="order-1 lg:order-2 flex justify-center animate-fade-up" style={{ animationDelay: '0.15s' }}>
-          <div className="relative w-72 h-72 sm:w-96 sm:h-96 animate-float">
-            <div className="absolute inset-0 rounded-full bg-gradient-to-br from-violet-200 to-purple-100 shadow-2xl" />
+          <div className="relative w-72 h-72 sm:w-[26rem] sm:h-[26rem] animate-float">
             <div className="absolute -inset-4 rounded-full border border-violet-200/60" />
             <div className="absolute -inset-8 rounded-full border border-violet-100/40" />
 
-            <div className="absolute inset-6 rounded-full overflow-hidden flex items-center justify-center">
-              <div className="text-center">
-                <div className="w-24 h-24 mx-auto mb-4 rounded-full bg-white/75 backdrop-blur flex items-center justify-center shadow-lg">
-                  <Beaker size={42} className="text-violet-700" />
-                </div>
-                <p className="font-display text-violet-700 text-sm font-semibold italic">Hydrating Serum</p>
-                <p className="text-xs text-violet-500 mt-1">12 500 FCFA</p>
-              </div>
+            <div className="absolute inset-0 rounded-full overflow-hidden shadow-2xl shadow-violet-200 ring-8 ring-white/70">
+              <Image
+                src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=900&q=80&auto=format&fit=crop"
+                alt="Cosmétiques SKEU"
+                fill
+                priority
+                sizes="(max-width: 640px) 288px, 416px"
+                className="object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-violet-900/25 via-transparent to-transparent" />
             </div>
 
-            <div className="absolute -left-8 top-1/4 bg-white rounded-2xl shadow-lg px-3 py-2 text-xs font-semibold text-gray-700 animate-pulse-soft inline-flex items-center gap-2">
+            <div className="absolute -left-6 top-1/4 bg-white rounded-2xl shadow-lg px-3 py-2 text-xs font-semibold text-gray-700 animate-pulse-soft inline-flex items-center gap-2">
               <BadgeCheck size={14} className="text-emerald-600" />
-              Naturel
+              100% Naturel
             </div>
             <div
-              className="absolute -right-6 bottom-1/4 bg-white rounded-2xl shadow-lg px-3 py-2 text-xs font-semibold text-gray-700 animate-pulse-soft inline-flex items-center gap-2"
+              className="absolute -right-4 bottom-1/4 bg-white rounded-2xl shadow-lg px-3 py-2 text-xs font-semibold text-gray-700 animate-pulse-soft inline-flex items-center gap-2"
               style={{ animationDelay: '1s' }}
             >
               <Star size={14} className="text-amber-400 fill-amber-400" />
-              4.9/5
+              4.9/5 · +2 000 clientes
+            </div>
+            <div className="absolute left-1/2 -translate-x-1/2 -bottom-4 bg-white rounded-2xl shadow-lg px-4 py-2 text-xs font-semibold text-violet-700 inline-flex items-center gap-2">
+              <Sparkles size={14} className="text-violet-500" />
+              Nouvelle collection Glow
             </div>
           </div>
         </div>
       </div>
 
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 text-violet-400 animate-bounce">
+      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 hidden lg:flex flex-col items-center gap-1 text-violet-400 animate-bounce">
         <div className="w-5 h-8 border-2 border-violet-300 rounded-full flex justify-center pt-1.5">
           <div className="w-1 h-2 bg-violet-400 rounded-full" />
         </div>

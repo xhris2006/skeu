@@ -12,7 +12,8 @@ import Link from 'next/link'
 
 interface Product {
   _id: string; name: string; description: string; price: number
-  images: string[]; category: string; badge?: string; discount?: number; stock: number
+  images: string[]; category: string; badge?: string; discount?: number
+  rating?: number; stock: number
 }
 
 export default function ProductDetailPage() {
@@ -101,10 +102,14 @@ export default function ProductDetailPage() {
             <div className="flex items-center gap-2 mb-4">
               <div className="flex">
                 {[...Array(5)].map((_, i) => (
-                  <Star key={i} size={14} className="text-amber-400 fill-amber-400" />
+                  <Star
+                    key={i}
+                    size={14}
+                    className={i < (product.rating || 5) ? 'text-amber-400 fill-amber-400' : 'text-gray-200 fill-gray-200'}
+                  />
                 ))}
               </div>
-              <span className="text-xs text-gray-400">(4.9) · 128 avis</span>
+              <span className="text-xs text-gray-400">({(product.rating || 5).toFixed(1)}) · avis clients</span>
             </div>
 
             {/* Price */}

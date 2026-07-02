@@ -9,6 +9,7 @@ export interface IProduct extends Document {
   stock:       number
   badge?:      string   // ex: "Best Seller", "50% OFF", "New"
   discount?:   number   // pourcentage de réduction
+  rating?:     number   // note moyenne sur 5
   featured:    boolean
   active:      boolean
   createdAt:   Date
@@ -25,6 +26,7 @@ const ProductSchema = new Schema<IProduct>(
     stock:       { type: Number, required: true, default: 0, min: 0 },
     badge:       { type: String },
     discount:    { type: Number, min: 0, max: 100 },
+    rating:      { type: Number, min: 0, max: 5 },
     featured:    { type: Boolean, default: false },
     active:      { type: Boolean, default: true },
   },

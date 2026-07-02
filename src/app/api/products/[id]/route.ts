@@ -2,8 +2,13 @@ import { NextRequest, NextResponse } from 'next/server'
 import { connectDB } from '@/lib/db'
 import Product from '@/models/Product'
 import { isAdminFromRequest } from '@/lib/auth'
+import { getCatalogProduct } from '@/data/products'
 
 export async function GET(_: NextRequest, { params }: { params: { id: string } }) {
+  // Produits du catalogue de démonstration (ids "skeu-XX", hors MongoDB)
+  const catalogProduct = getCatalogProduct(params.id)
+  if (catalogProduct) return NextResponse.json({ product: catalogProduct })
+
   try {
     await connectDB()
     const product = await Product.findById(params.id).lean()

@@ -106,10 +106,10 @@ export default function AccountPage() {
               </div>
 
               <div className="bg-white border border-violet-100 rounded-[32px] p-8 shadow-sm">
-                <h3 className="font-display text-3xl mb-3">Acces rapide</h3>
+                <h3 className="font-display text-3xl mb-3">Accès rapide</h3>
                 <div className="space-y-3 text-sm text-gray-500">
-                  <p>Votre session est active et securisee par cookie httpOnly.</p>
-                  <p>Les comptes sont sauvegardes dans MongoDB.</p>
+                  <p>Votre session est active et sécurisée par cookie httpOnly.</p>
+                  <p>Les comptes sont sauvegardés dans MongoDB.</p>
                 </div>
                 <div className="mt-6 space-y-3">
                   <Link href="/products" className="btn-primary text-sm inline-block w-full text-center">
